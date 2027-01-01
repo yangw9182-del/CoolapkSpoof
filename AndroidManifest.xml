@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.coolapk.spoof"
+    android:versionCode="4"
+    android:versionName="1.2">
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="30" />
+    <application android:label="酷安版本伪装" android:allowBackup="false">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="仅对评论接口伪装 16.7.5 并重建 V3 签名 X-App-Token，其他接口保持原版以免话题页解析失败" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
