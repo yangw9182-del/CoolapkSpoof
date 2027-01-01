@@ -1,0 +1,5 @@
+out/
+dexout/
+apk/
+module.jar
+*.idsig
